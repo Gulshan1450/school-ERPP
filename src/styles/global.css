@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-brand-ink antialiased font-sans text-left;
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  section {
+    @apply my-8;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading leading-tight;
+  }
+
+  p {
+    @apply leading-relaxed text-neutral-600;
+  }
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  @apply bg-brand-purple text-white;
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}
+
+.heading-main {
+  font-family: "Syne", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.highlight-span {
+  display: inline-block;
+  margin-top: 0.35rem;
+  background: #000;
+  color: #fff;
+  padding: 0.25rem 0.55rem;
+  border-radius: 0.4rem;
+}
+
+.body-copy {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
